@@ -1,10 +1,10 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "date": "2026-12-20",
   "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
-  "sha256": "c0d87409b14d90d5575ee1110240ea432bd2ea8ceb27ef4a795b28e78519f24e",
-  "size": 956416,
-  "notes": "1. 版本号往前挪一格，验证自动提示",
+  "sha256": "f7c16798cc0a2d56db2867bcfcd8e0b03bbdbedbf0704f7d098ac4fba0ed78fb",
+  "size": 957440,
+  "notes": "1. 更新提示窗里多余的两行字去掉了",
   "mandatory": false,
-  "notice": {"id":"e2bbf6e1dd6e","title":"公告","text":"我叫BBT","level":"info","url":""}
+  "notice": {"id":"ec955e0fe369","title":"公告","text":"我叫BBT","level":"info","url":""}
 }
