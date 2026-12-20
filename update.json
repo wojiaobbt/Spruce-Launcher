@@ -1,9 +1,9 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "date": "2026-12-20",
   "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
-  "sha256": "791d829a768b6e6194d671c1d442751a76e58285414ac59e7dbec47e5674c5ca",
-  "size": 967680,
+  "sha256": "603411236e88fc3d4b0b576318211f5c44abb9e997cdc9a35a350e3f8fe837db",
+  "size": 968192,
   "notes": "1. 修了个小毛病：连点两下「检查更新」，旧提示会挡在按钮下面不走",
   "mandatory": false
 }
