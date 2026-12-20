@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-20",
+  "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
+  "sha256": "48cb1be84c2ff2f390dffde9324f265a8dde55ca54765ad4bc56d0e8122d7178",
+  "size": 952832,
+  "notes": "1. 导入整合包时底部有进度条，能看清解压到第几个文件\n2. 左侧显示压缩包名，不再是一串 1.20.1-forge-47.3.22\n3. 修了原版 1.20.1 也被贴包名的问题\n4. 打开自动检查更新，点一下就自己换好，不用开浏览器",
+  "mandatory": false
+}
