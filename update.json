@@ -2,8 +2,8 @@
   "version": "1.1.1",
   "date": "2026-12-20",
   "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
-  "sha256": "75cfba3a9967075ae4db438927750e6c5e2a2adca26e1da618699fbd2a7cd578",
-  "size": 952832,
+  "sha256": "b80b3df75230c6a833aff2e53c7209fcdda3c641dfdb1461895c9e2d78ae04e9",
+  "size": 953856,
   "notes": "1. 检查更新、下载更新包改走国内能连上的镜像，不会再卡半天没反应\n2. 网络慢的时候下载超时放宽，不会下到一半报错",
   "mandatory": false
 }
