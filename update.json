@@ -2,8 +2,8 @@
   "version": "1.1.2",
   "date": "2026-12-20",
   "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
-  "sha256": "4f223a219a7406601553f56b94e2ff5c9818253da2435426778b8acd281748b0",
-  "size": 741,
-  "notes": "1. 测试用",
+  "sha256": "2a38a98ec2dce1a43335a7415925b938028eaff1a1b1ac5b4220cc26e35ab373",
+  "size": 956416,
+  "notes": "1. 更新前先检查下载到的是不是真程序，不对就不换，避免装坏\n2. 覆盖完核对文件大小，对不上自动还原旧版继续用",
   "mandatory": false
 }
