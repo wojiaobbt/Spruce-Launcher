@@ -1,1 +1,9 @@
-{"version":"1.1.6","date":"2026-12-20","url":"https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe","sha256":"f7c16798cc0a2d56db2867bcfcd8e0b03bbdbedbf0704f7d098ac4fba0ed78fb","size":957440,"notes":"1. 更新提示窗里多余的两行字去掉了","mandatory":false}
+{
+  "version": "1.1.7",
+  "date": "2026-12-20",
+  "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
+  "sha256": "8a843e3fb7789b635fb8396da0c3693026f6ae919b569bc169a0c21a99677d5b",
+  "size": 967680,
+  "notes": "1. 左边加了「检查更新」按钮，想自己看有没有新版就点一下\n2. 查更新改成五个镜像同时问，比之前快很多",
+  "mandatory": false
+}
