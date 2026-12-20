@@ -1,1 +1,10 @@
-{"version":"1.1.11","date":"2026-12-20","url":"https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe","sha256":"2ea2fcf8570f216d1ef4eb644e04536c30153aebdf58422353cd99162cb5cd31","size":968192,"notes":"1. 修了个小毛病：连点两下「检查更新」，旧提示会挡在按钮下面不走","mandatory":false,"notice":{"id":"e7cd57911934","title":"818","text":"818","url":"","level":"info","date":"2026-12-20"}}
+{
+  "version": "1.1.16",
+  "date": "2026-12-20",
+  "url": "https://raw.githubusercontent.com/wojiaobbt/Spruce-Launcher/main/Spruce-Launcher/Spruce.exe",
+  "sha256": "f75e8e6561e25081a8f1c921387cc5f3f8dc35479972b33e33b50051dcacbc28",
+  "size": 992768,
+  "notes": "1. 修了个小毛病：连点两下「检查更新」，旧提示会挡在按钮下面不走",
+  "mandatory": false,
+  "notice": {"id":"e7cd57911934","title":"818","text":"818","url":"","level":"info","date":"2026-12-20"}
+}
